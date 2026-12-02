@@ -5,3 +5,6 @@
 [submodule "clmplus"]
 	path = clmplus
 	url = https://github.com/gpitt71/clmplus
+[submodule "poissonsuperlearner"]
+	path = poissonsuperlearner
+	url = https://github.com/gpitt71/poissonsuperlearner
